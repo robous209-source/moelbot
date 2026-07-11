@@ -14,9 +14,8 @@ CHAT_IDS = [
 def home():
     return "MoelBot Aktif"
 
-@app.route("/upload", methods=["GET", "POST"])
+@app.route("/upload", methods=["POST"])
 def upload():
-    return "UPLOAD TERPANGGIL " + request.method
 
     if "photo" not in request.files:
         return {
