@@ -16,6 +16,8 @@ def home():
 
 @app.route("/upload", methods=["POST"])
 def upload():
+    print(request.files)
+    return "OK"
 
     if "photo" not in request.files:
         return {
