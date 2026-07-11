@@ -3,7 +3,7 @@ import requests
 
 app = Flask(__name__)
 
-BOT_TOKEN = "8885482965:AAEILqu95mtSpvmUbGuaCW5YX8oIp6M6ULE"
+BOT_TOKEN = "8885482965:AAFkoJIqBu3enwaaMGo0YGqmsi6J0TFwo2M"
 
 CHAT_IDS = [
     "7674016485",
