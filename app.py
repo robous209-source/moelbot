@@ -16,8 +16,24 @@ def home():
 
 @app.route("/upload", methods=["POST"])
 def upload():
-    print(request.files)
-    return "OK"
+    photo = request.files["photo"]
+
+    url = f"https://api.telegram.org/bot{TOKEN}/sendPhoto"
+
+    files = {
+        "photo": photo
+    }
+
+    data = {
+        "chat_id": CHAT_ID,
+        "caption": "Foto dari iPhone"
+    }
+
+    response = requests.post(url, files=files, data=data)
+
+    print(response.text)  # lihat hasil Telegram
+
+    return response.text
 
     if "photo" not in request.files:
         return {
